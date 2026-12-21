@@ -1,0 +1,17 @@
+image:
+  repository: longppham5/orders
+  tag: "0.1.0"
+  pullPolicy: IfNotPresent
+
+inventoryUrl: http://inventory.inventory-namespace.svc.cluster.local:8080
+
+persistence:
+  existingClaim: orders-data
+
+resources:
+  requests:
+    cpu: 300m
+    memory: 64Mi
+  limits:
+    cpu: 300m
+    memory: 128Mi
