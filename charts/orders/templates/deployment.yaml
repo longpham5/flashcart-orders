@@ -56,4 +56,4 @@ spec:
       volumes:
         - name: data
           persistentVolumeClaim:
-            claimName: {{ required "persistence.existingClaim is required" .Values.persistence.existingClaim | quote }}
+            claimName: {{ default .Values.persistence.claimName .Values.persistence.existingClaim | required "A persistence claim name is required" | quote }}

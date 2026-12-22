@@ -6,7 +6,9 @@ image:
 inventoryUrl: http://inventory.inventory-namespace.svc.cluster.local:8080
 
 persistence:
-  existingClaim: orders-data
+  claimName: orders-data
+  size: 1Gi
+  existingClaim: ""
 
 resources:
   requests:
